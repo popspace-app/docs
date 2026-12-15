@@ -42,7 +42,8 @@
   },
   "logo": {
     "light": "/images/Group25-1.png",
-    "dark": "/images/Group28.png"
+    "dark": "/images/Group28.png",
+    "href": "https://popspace.chaoperty.com/"
   },
   "navbar": {
     "links": [
@@ -78,5 +79,12 @@
   },
   "background": {
     "decoration": "gradient"
+  },
+  "banner": {
+    "content": "พร้อมหาตลาดขายของแล้วหรือยัง?",
+    "type": "info",
+    "color": {
+      "light": "#FE5E00"
+    }
   }
 }
