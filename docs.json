@@ -28,13 +28,13 @@
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
+          "anchor": "เข้าสู่ระบบสำหรับผู้จัดงาน",
+          "href": "https://popspace.chaoperty.com/owner",
           "icon": "book-open-cover"
         },
         {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
+          "anchor": "หาพื้นที่ขายของ",
+          "href": "https://popspace.chaoperty.com/",
           "icon": "newspaper"
         }
       ]
@@ -53,7 +53,7 @@
     ],
     "primary": {
       "type": "button",
-      "label": "PopSpace by Chaoperty",
+      "label": "เข้าสู่ระบบ",
       "href": "https://popspace.chaoperty.com/"
     }
   },
