@@ -79,12 +79,5 @@
   },
   "background": {
     "decoration": "gradient"
-  },
-  "banner": {
-    "content": "พร้อมหาตลาดขายของแล้วหรือยัง?",
-    "type": "info",
-    "color": {
-      "light": "#FE5E00"
-    }
   }
 }
