@@ -2,26 +2,26 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "version": 2,
-  "name": "Mintlify Starter Kit",
+  "name": "Popspace by Chaopert's Policy",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#0F348A",
+    "light": "#F16D09",
+    "dark": "#C14B0B"
   },
-  "favicon": "/favicon.svg",
+  "favicon": {
+    "light": "/images/Group38.png",
+    "dark": "/images/Group37.png"
+  },
   "navigation": {
     "pages": [
       {
         "group": "PopSpace by Chaoperty",
         "pages": [
-          "index",
-          "quickstart",
-          "quickstart-2",
-          "quickstart-2-2",
-          "quickstart-2-2-2",
-          "quickstart-2-2-2-2",
-          "quickstart-2-2-2-2-2",
-          "quickstart-2-2-2-2-2-2"
+          "terms-of-service",
+          "privacy-policy",
+          "booking-payment-policy",
+          "package-policy",
+          "organizer-tenant-policy"
         ]
       }
     ],
@@ -41,20 +41,20 @@
     }
   },
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/images/Group38.png",
+    "dark": "/images/Group37.png"
   },
   "navbar": {
     "links": [
       {
         "label": "Support",
-        "href": "mailto:support@mintlify.com"
+        "href": "https://line.me/R/ti/p/@chaoperty?from=page&searchId=chaoperty"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "PopSpace by Chaoperty",
+      "href": "https://popspace.chaoperty.com/"
     }
   },
   "contextual": {
@@ -71,9 +71,9 @@
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "facebook": "https://facebook.com/ChaopertyApp",
+      "youtube": "https://youtube.com/@chaoperty",
+      "instagram": "https://instagram.com/chaoperty"
     }
   }
 }
