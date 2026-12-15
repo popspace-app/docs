@@ -12,10 +12,16 @@
   "navigation": {
     "pages": [
       {
-        "group": "Getting Started",
+        "group": "PopSpace by Chaoperty",
         "pages": [
           "index",
-          "quickstart"
+          "quickstart",
+          "quickstart-2",
+          "quickstart-2-2",
+          "quickstart-2-2-2",
+          "quickstart-2-2-2-2",
+          "quickstart-2-2-2-2-2",
+          "quickstart-2-2-2-2-2-2"
         ]
       }
     ],
