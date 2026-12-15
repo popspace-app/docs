@@ -28,14 +28,14 @@
     "global": {
       "anchors": [
         {
-          "anchor": "เข้าสู่ระบบสำหรับผู้จัดงาน",
-          "href": "https://popspace.chaoperty.com/owner",
-          "icon": "book-open-cover"
-        },
-        {
           "anchor": "หาพื้นที่ขายของ",
           "href": "https://popspace.chaoperty.com/",
           "icon": "newspaper"
+        },
+        {
+          "anchor": "เข้าสู่ระบบสำหรับผู้จัดงาน",
+          "icon": "book-open-cover",
+          "href": "https://popspace.chaoperty.com/owner"
         }
       ]
     }
