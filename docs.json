@@ -75,5 +75,8 @@
       "youtube": "https://youtube.com/@chaoperty",
       "instagram": "https://instagram.com/chaoperty"
     }
+  },
+  "background": {
+    "decoration": "gradient"
   }
 }
