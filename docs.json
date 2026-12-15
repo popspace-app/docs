@@ -1,6 +1,6 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
+  "theme": "maple",
   "version": 2,
   "name": "Popspace by Chaopert's Policy",
   "colors": {
@@ -9,8 +9,8 @@
     "dark": "#C14B0B"
   },
   "favicon": {
-    "light": "/images/Group38.png",
-    "dark": "/images/Group37.png"
+    "light": "/images/Group28.png",
+    "dark": "/images/Group25-1.png"
   },
   "navigation": {
     "pages": [
@@ -41,8 +41,8 @@
     }
   },
   "logo": {
-    "light": "/images/Group38.png",
-    "dark": "/images/Group37.png"
+    "light": "/images/Group25.png",
+    "dark": "/images/Group29.png"
   },
   "navbar": {
     "links": [
