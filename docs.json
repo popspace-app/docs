@@ -1,16 +1,16 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "maple",
+  "theme": "aspen",
   "version": 2,
   "name": "Popspace by Chaopert's Policy",
   "colors": {
     "primary": "#0F348A",
-    "light": "#F16D09",
-    "dark": "#C14B0B"
+    "light": "#6795FF",
+    "dark": "#0F348A"
   },
   "favicon": {
-    "light": "/images/Group28.png",
-    "dark": "/images/Group25-1.png"
+    "light": "/images/Group25.png",
+    "dark": "/images/Group29.png"
   },
   "navigation": {
     "pages": [
@@ -41,13 +41,13 @@
     }
   },
   "logo": {
-    "light": "/images/Group25.png",
-    "dark": "/images/Group29.png"
+    "light": "/images/Group25-1.png",
+    "dark": "/images/Group28.png"
   },
   "navbar": {
     "links": [
       {
-        "label": "Support",
+        "label": "ช่วยเหลือ",
         "href": "https://line.me/R/ti/p/@chaoperty?from=page&searchId=chaoperty"
       }
     ],
